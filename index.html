@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio Tias Hapsari Sasmito</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+        section {
+            padding: 80px 0;
+        }
+
+        /* ===== PROFILE BULET ===== */
+        .profile-img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #0d6efd;
+            transition: transform 0.3s ease;
+        }
+        .profile-img:hover {
+            transform: scale(1.08);
+        }
+
+        /* ===== PORTFOLIO HOVER ===== */
+        .portfolio .card {
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        .portfolio .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        .portfolio .card:active {
+            transform: scale(0.97);
+        }
+    </style>
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#home">MyPortfolio</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+                <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- ===== HOME ===== -->
+<section id="home" class="text-center bg-white" style="padding-top:120px;">
+    <div class="container">
+        <img src="Profil saya.jpg" alt="Profile" class="profile-img mb-3">
+        <h2 class="fw-bold mt-3">Tias Hapsari Sasmito</h2>
+        <p class="text-muted">Web Developer | Designer | Freelancer</p>
+        <a href="#portfolio" class="btn btn-primary mt-2">Lihat Karya Saya</a>
+    </div>
+</section>
+
+<!-- ===== PORTFOLIO ===== -->
+<section id="portfolio" class="portfolio">
+    <div class="container">
+        <h3 class="text-center fw-bold mb-5">Portfolio</h3>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="project pertama.png" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Project 1</h5>
+                        <p class="card-text">Project membuat Portal Berita.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="Project kedua.png" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Project 2</h5>
+                        <p class="card-text">Project membuat Profil Saya.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="Project ketiga.png" class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="card-title">Project 3</h5>
+                        <p class="card-text">Project Membat Layout Websait.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section id="skills" class="bg-light">
+    <div class="container text-center">
+        <h3 class="fw-bold mb-4">Skills</h3>
+        <p>HTML • CSS • Bootstrap • JavaScript</p>
+    </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="bg-white">
+    <div class="container">
+        <h3 class="text-center fw-bold mb-4">Contact Me</h3>
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <form>
+                    <div class="mb-3">
+                        <label class="form-label">Nama</label>
+                        <input type="text" class="form-control" placeholder="Masukkan nama...">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" placeholder="Masukkan email...">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Pesan</label>
+                        <textarea class="form-control" rows="4" placeholder="Masukkan pesan..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Kirim</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- FOOTER -->
+    <footer class="bg-primary text-white text-center py-3">
+        <p class="mb-0">&copy; 2025 Portfolio Saya. All Rights Reserved.</p>
+    </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
